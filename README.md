@@ -1,27 +1,37 @@
+<div align="center">
+
 # kimare16
 
-Automation · Security · Systems
+**Automation / Security / Systems**
 
-I build practical tools for everyday life and technical workflows. Most of my projects start with something repetitive, unnecessarily complicated or simply worth exploring.
+</div>
 
-I use Windows 10 and Manjaro Linux on my personal machines, work with Windows 11 and other operating systems, and am expanding my knowledge of Linux-based environments.
+If I have to do something twice, I start wondering if a script could do it for me.
 
-I'm particularly interested in security, infrastructure, resilience, disaster recovery planning and system performance. I enjoy experimenting with technology in controlled lab environments.
+I build tools, experiment with systems and have a habit of giving retired hardware another job.
 
-## Technical interests
+## ⚙️ My toolbox
 
-- Automation and software tooling
-- System maintenance and migration
-- Infrastructure, security and resilience
-- Giving old technology a second life
+Windows 10 and Manjaro Linux at home. Windows 11 and other operating systems at work.
 
 **Comfortable with:** Bash, PowerShell, Python
-**Currently learning:** Go, Policy as Code, OpenTofu, Ansible
 
-## Currently building
+From system maintenance and migrations to automating the little things nobody enjoys doing manually.
 
-- **MediaForge:** Media processing and workflow automation.
-- **AgentCore:** AI agent tooling and coordination.
-- **VAIO Revival:** Repurposing a 2008 Sony VAIO with Debian as an Ansible control node for my home lab (planned project).
+## 🧪 In the lab
 
-![Dual boot — Manjaro Linux / Windows 10](panoramica-boot.png)
+Exploring security, infrastructure, resilience, disaster recovery and system performance in controlled lab environments.
+
+**Currently learning:** Go, Policy as Code, OpenTofu, Ansible.
+
+## 🛠️ Currently building
+
+- **MediaForge:** Making media workflows less complicated.
+- **AgentCore:** Experimenting with AI agent tooling and coordination.
+- **VAIO Revival:** Giving a 2008 Sony VAIO a second life as a Debian-based Ansible control node. Work in progress.
+
+---
+
+<div align="center">
+<img src="panoramica-boot.png" alt="Dual boot — Manjaro Linux / Windows 10" width="720">
+</div>
