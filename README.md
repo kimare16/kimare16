@@ -33,5 +33,5 @@ Exploring security, infrastructure, resilience, disaster recovery and system per
 ---
 
 <div align="center">
-<img src="panoramica-boot.png" alt="Dual boot — Manjaro Linux / Windows 10" width="720">
+<img src="panoramica-boot.png" alt="Dual boot — Manjaro Linux / Windows 10" width="540">
 </div>
