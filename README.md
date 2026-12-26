@@ -28,7 +28,27 @@ Exploring security, infrastructure, resilience, disaster recovery and system per
 
 - **MediaForge:** Making media workflows less complicated.
 - **AgentCore:** Experimenting with AI agent tooling and coordination.
-- **VAIO Revival:** Giving a 2008 Sony VAIO a second life as a Debian-based Ansible control node. Work in progress.
+- **VAIO Revival:** Giving a 2008 Sony VAIO a second life as a Debian-based Ansible control node, with memory and storage upgrades as part of the revival. Work in progress.
+
+## ♻️ Old tech, new tricks
+
+Because obsolete doesn't mean useless.
+
+**Back in service**
+
+- 🕰️ 1GB RAM tablet · Repurposed as a Nixie-style clock.
+- 🎮 PS Vita / PS TV · Homebrew and entertainment, including long journeys with the Vita.
+- 🚗 PSP-3001 · Short-trip companion. Especially useful while waiting at the mechanic.
+- 👾 PSP-2001 · Retro gaming (GBC/GBA) and portable media centre.
+- 🎵 iPod Classic · Revived with Rockbox.
+- 🕹️ PS3 · Retro gaming and homebrew.
+- 🎥 Redmi Note 9 Pro · Repurposed as a wide-angle camera.
+- 📸 iPhone 8 · My former go-to for car photography. Still delivers impressive results for its age. Now repurposed as a close-up camera (also testing a community-built iPod-style music player).
+
+**Awaiting their next mission**
+
+- 📱 Nexus 6 · Running LineageOS. Retired from daily-driver duty, awaiting its next mission.
+- 🔋 NVIDIA Shield Tablet · Still looking for a new purpose.
 
 ---
 
