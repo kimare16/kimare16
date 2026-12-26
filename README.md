@@ -1,16 +1,18 @@
-## Hi there 👋
+# kimare16
 
-<!--
-**kimare16/kimare16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation · Systems · Software.
 
-Here are some ideas to get you started:
+I build tools that remove friction — scripts, agents and small systems that do the quiet work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Building
+
+- **MediaForge** — in development.
+- **AgentCore** — in development.
+
+## Interests
+
+Automation · systems engineering · software tooling · agents · security-minded design
+
+---
+
+*Curiosity. Progress. Life.*
