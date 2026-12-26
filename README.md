@@ -1,12 +1,12 @@
 <div align="center">
 
-<h1><strong>⚙️ kimare16 🥊</strong></h1>
+<h1>⚙️ 𝗸𝗶𝗺𝗮𝗿𝗲𝟭𝟲 🥊</h1>
 
 **Automation / Security / Systems**
 
 </div>
 
-If I have to do something twice, I start wondering if a script could do it for me.
+🤖 If I have to do something twice, I start wondering if a script could do it for me. ⚙️🛡️😏
 
 I build tools, experiment with systems and have a habit of giving retired hardware another job.
 
