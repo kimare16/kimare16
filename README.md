@@ -36,10 +36,9 @@ From system maintenance and migrations to automating the little things nobody en
 
 ## 🧪 In the lab
 
-- **VAIO Revival:** Giving a 2008 Sony VAIO a second life as a headless Debian-based Ansible control node — screen dead, running over HDMI, SSH and Wi-Fi, with memory and storage upgrades as part of the revival. Work in progress.
-- **Taming Windows:** Turning a stubborn system into something quieter, leaner and more predictable.
-- **Automation:** Small scripts for the jobs that keep coming back.
-- **Linux:** More at home in a terminal every day.
+- 🔭 **Currently learning:** Go, Ansible, OpenTofu and Policy as Code.
+- 🛠️ **Currently building:** MediaForge, AgentCore and a collection of small tools that solve real problems.
+- 💻 **VAIO Revival:** Recovered a 2008 Sony VAIO and running it headless — screen dead, HDMI for local access — with Debian and Ansible installed as a control node over Wi-Fi. SSH access and DNS are defined. AI test pending.
 
 ## ♻️ Old tech, new tricks
 
@@ -62,6 +61,12 @@ Because obsolete doesn't mean useless.
 
 - **Huawei P8 Lite**
 - **Nokia Lumia 520**
+- **1GB tablet** · Donated to a charity project.
+- **PS Vita** · Sold.
+- **PSP** · Broken.
+- **Nintendo 3DS** · Broken.
+- **Old laptop** · Sent for recycling.
+- **Old desktop PC** · Sent for recycling.
 
 **Awaiting reassignment**
 
