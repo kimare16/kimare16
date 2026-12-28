@@ -90,7 +90,7 @@ Because obsolete doesn't mean useless.
 </div>
   
   <!-- phrase:start -->
-> The right man in the wrong place can make all the difference in the world.
+> Cold water doesn't get warmer if you wait to jump.
 <!-- phrase:end -->
 
 ---
