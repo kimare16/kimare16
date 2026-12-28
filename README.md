@@ -73,11 +73,11 @@ Because obsolete doesn't mean useless.
 </details>
 
 <div align="center">
-
-  ![Metrics](./metrics.svg)
-
+  
+![Metrics](./metrics.svg)
+  
 </div>
-
+  
   <!-- phrase:start -->
 > The right man in the wrong place can make all the difference in the world.
 <!-- phrase:end -->
