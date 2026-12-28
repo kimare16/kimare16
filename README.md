@@ -36,9 +36,15 @@ From system maintenance and migrations to automating the little things nobody en
 
 ## 🧪 In the lab
 
+Most of my experiments start with a simple question:
+
+> Can this be made easier, safer or less repetitive?
+
 - 🔭 **Currently learning:** Go, Ansible, OpenTofu and Policy as Code.
-- 🛠️ **Currently building:** MediaForge, AgentCore and a collection of small tools that solve real problems.
-- 💻 **VAIO Revival:** Recovered a 2008 Sony VAIO and running it headless — screen dead, HDMI for local access — with Debian and Ansible installed as a control node over Wi-Fi. SSH access and DNS are defined. AI test pending.
+- 🛠️ **Currently building:**
+  - **MediaForge:** An automated media-processing pipeline.
+  - **AgentCore:** A personal automation framework that brings local models, tools and workflows together.
+  - **VAIO Revival:** Recovered a 2008 Sony VAIO and running it headless — screen dead, HDMI for local access — with Debian and Ansible installed as a control node over Wi-Fi. SSH access and DNS are defined. AI test pending.
 
 ## ♻️ Old tech, new tricks
 
@@ -49,40 +55,29 @@ Because obsolete doesn't mean useless.
 
 **Back in service**
 
-- **Samsung Galaxy S10+** · Repurposed as a smart clock, media remote and secondary monitor.
-- **Samsung Galaxy S7** · Repurposed as an IP webcam.
-- **Redmi Note 9 Pro** · Repurposed as a wide-angle camera.
-- **Redmi Note 7** · Repurposed as a baby monitor.
-- **Redmi 4A** · Repurposed as a smart remote.
-- **HP 250 G4** · Repurposed as a home server running Debian.
-- **LG G4** · Repurposed as an audio player and digital photo frame.
+- **Sony VAIO (2008)** · Headless Debian and Ansible control node.
+- **Old tablet** · Baby monitor.
+- **Old smartphone** · IP camera.
+- **Another old smartphone** · Kitchen clock and photo frame.
+- **1GB laptop** · Web server.
 
 **Retired with honours**
 
-- **Huawei P8 Lite**
-- **Nokia Lumia 520**
-- **1GB tablet** · Donated to a charity project.
-- **PS Vita** · Sold.
-- **PSP** · Broken.
-- **Nintendo 3DS** · Broken.
-- **Old laptop** · Sent for recycling.
-- **Old desktop PC** · Sent for recycling.
+- **A very old laptop** · Sent to recycling.
+- **A very old desktop** · Sent to recycling.
+- **Old phones** · Sent to recycling.
+- **Old tablets** · Sent to recycling.
+- **Old laptop** · Sent to recycling.
+- **Old desktop** · Sent to recycling.
+- **An old monitor** · Sent to recycling.
 
 **Awaiting reassignment**
 
-- **Samsung Galaxy A3 (2016)**
-- **Samsung Galaxy A5 (2017)**
-- **Sony Xperia M2**
-- **Alcatel One Touch Idol 3**
-- **Microsoft Surface RT**
+- **A few phones**
+- **A few tablets**
+- **A few laptops**
 
 </details>
-
-## 💾 Memory banks
-
-Pascal, BASIC, Visual Basic and C/C++ live there — mostly dormant, occasionally useful, never completely forgotten.
-
-Still learning. Still experimenting. Still giving old hardware another chance.
 
 <!-- phrase:start -->
 > The right man in the wrong place can make all the difference in the world.
@@ -92,8 +87,6 @@ Still learning. Still experimenting. Still giving old hardware another chance.
 
 <div align="center">
 
-![A view from above the clouds](./panoramic_photo.jpg)
-
-*A view from above the clouds.*
+![Dual boot selection screen](./panoramica-boot.png)
 
 </div>
