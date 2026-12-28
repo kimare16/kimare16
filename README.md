@@ -25,6 +25,7 @@ Windows 10 and Manjaro Linux at home. Windows 11 and other operating systems at 
   <img height="28" alt="Go" src="https://cdn.simpleicons.org/go" />
   <img height="28" alt="Linux" src="https://cdn.simpleicons.org/linux" />
   <img height="28" alt="Debian" src="https://cdn.simpleicons.org/debian" />
+  <img height="28" alt="Manjaro" src="https://cdn.simpleicons.org/manjaro" />
   <img height="28" alt="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" />
   <img height="28" alt="Ansible" src="https://cdn.simpleicons.org/ansible" />
   <img height="28" alt="OpenTofu" src="https://cdn.simpleicons.org/opentofu" />
@@ -55,26 +56,36 @@ Because obsolete doesn't mean useless.
 
 **Back in service**
 
-- **1GB RAM tablet** · Nixie clock.
-- **PS Vita / PS TV**
-- **PSP-3001**
-- **PSP-2001**
-- **iPod Classic** · Rockbox.
-- **PS3**
-- **Redmi Note 9 Pro** · Wide-angle camera.
-- **iPhone 8** · Close-up camera.
-- **Sony VAIO (2008)** · Headless Debian and Ansible.
+- 🕰️ **1GB RAM tablet** · Nixie clock.
+- 🎮 **PS Vita / PS TV** · Retro gaming, back in service.
+- 🕹️ **PSP-3001** · Retro handheld.
+- 🕹️ **PSP-2001** · Retro handheld.
+- 🎵 **iPod Classic** · Music with Rockbox.
+- 👾 **PS3** · Retro console.
+- 📷 **Redmi Note 9 Pro** · Wide-angle camera.
+- 🔎 **iPhone 8** · Close-up camera.
+- 🖥️ **Sony VAIO (2008)** · Headless Debian with Ansible; SSH and DNS, AI pending.
 
 **Awaiting next mission**
 
-- **Nexus 6** · LineageOS.
-- **NVIDIA Shield Tablet**
+- 📱 **Nexus 6** · LineageOS; awaiting a mission.
+- 📟 **NVIDIA Shield Tablet** · Awaiting a mission.
 
 </details>
 
+## 📊 GitHub metrics
+
 <div align="center">
   
-![Metrics](./metrics.svg)
+![GitHub metrics](./metrics.svg)
+
+</div>
+
+## 🎵 On repeat
+
+<div align="center">
+
+![Apple Music](./music.svg)
   
 </div>
   
