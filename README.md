@@ -80,7 +80,7 @@ Pascal, BASIC, Visual Basic and C/C++ live there — mostly dormant, occasionall
 Still learning. Still experimenting. Still giving old hardware another chance.
 
 <!-- phrase:start -->
-> 2008 hasn't given up yet. Neither have I.
+> The right man in the wrong place can make all the difference in the world.
 <!-- phrase:end -->
 
 ---
