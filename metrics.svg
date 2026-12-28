@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="652" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="408" class="">
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#777}h2,h3{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400}h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3,svg{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}.no-wrap{white-space:nowrap}#metrics-end,.fill-width{width:100%}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.tracklist{display:flex;flex-direction:column;align-items:flex-start;margin-left:28px;margin-top:4px;width:100%}.track{display:flex;align-items:center;justify-content:center;margin-bottom:4px}.track img{margin:0 10px;border-radius:7px;flex-shrink:0}.track .artist,.track .name{width:387px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.track .name{font-size:14px;line-height:14px;height:14px;font-weight:600}.track .artist{font-size:12px;color:#666}.track .infos{flex-grow:1}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}svg.calendar{margin-left:13px;margin-top:4px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#777}h2,h3{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400}h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3,svg{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}.no-wrap{white-space:nowrap}#metrics-end,.fill-width{width:100%}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}svg.calendar{margin-left:13px;margin-top:4px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -44,70 +44,6 @@
                         </svg>
                         PowerShell
                     </div>
-                </div>
-            </section>
-            <section>
-                <h2 class="field">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                        <path fill-rule="evenodd" d="M14.184 1.143a1.75 1.75 0 00-2.502-.57L.912 7.916a1.75 1.75 0 00-.53 2.32l.447.775a1.75 1.75 0 002.275.702l11.745-5.656a1.75 1.75 0 00.757-2.451l-1.422-2.464zm-1.657.669a.25.25 0 01.358.081l1.422 2.464a.25.25 0 01-.108.35l-2.016.97-1.505-2.605 1.85-1.26zM9.436 3.92l1.391 2.41-5.42 2.61-.942-1.63 4.97-3.39zM3.222 8.157l-1.466 1a.25.25 0 00-.075.33l.447.775a.25.25 0 00.325.1l1.598-.769-.83-1.436zm6.253 2.306a.75.75 0 00-.944-.252l-1.809.87a.75.75 0 00-.293.253L4.38 14.326a.75.75 0 101.238.848l1.881-2.75v2.826a.75.75 0 001.5 0v-2.826l1.881 2.75a.75.75 0 001.238-.848l-2.644-3.863z"/>
-                    </svg>
-                    Starred topics
-                </h2>
-                <div class="row">
-                    <section>
-                        <div class="topics fill-width">
-                        </div>
-                    </section>
-                </div>
-            </section>
-            <section>
-                <h2 class="field">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                        <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM8 0a8 8 0 100 16A8 8 0 008 0zM6.379 5.227A.25.25 0 006 5.442v5.117a.25.25 0 00.379.214l4.264-2.559a.25.25 0 000-.428L6.379 5.227z"/>
-                    </svg>
-                    Suggested tracks
-                </h2>
-                <div class="row fill-width">
-                    <section>
-                        <div class="field">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M2.002 2.725a.75.75 0 01.797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 11-1.497.098 10.502 10.502 0 00-9.776-9.776.75.75 0 01-.7-.798zM2 13a1 1 0 112 0 1 1 0 01-2 0zm.84-5.95a.75.75 0 00-.179 1.489c2.509.3 4.5 2.291 4.8 4.8a.75.75 0 101.49-.178A7.003 7.003 0 002.838 7.05z"/>
-                            </svg>
-                            From Apple Music
-                        </div>
-                        <div class="tracklist">
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAHAAAAQQDAQAAAAAAAAAAAAAAAAEEBQYCAwcI/8QAKxAAAQQBAwMCBQUAAAAAAAAAAQIDBBEABQYhEhNBMVEHFBYiYSRScYHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAED/8QAGREBAQEBAQEAAAAAAAAAAAAAAAECIRIx/9oADAMBAAIRAxEAPwD05mLrgaSVKs/gCycyvKhvvUNQgMBzTXUoeUpLLdi/uVxZ/jk4Dtjd0Z/UDDjwprzqUlSw2gEti6+4Xxk9Ffbkt9xomrogiik+xB5Bzheu7413RZD7P6ONMBT3JaWQXHE9PBNkg2PYeozb8Kd36l9UqhS3XdQTqKgSomiFfvJPHAFEDwPxl1nWZ6s4V3XDF84ZAmUjeJufAd7XzIiyg47HsDrTRHk16G/6y75Td6sduNNlJIWsIsoUmx0gc8YEVv8A2XC3PAizISG460JShQoV27JIIHFi8p2wtHVpurQnhSqeSUkijXVSaHiwf9y9aNGkq2O0xISpEhLam1toVwtQsJUSOfTk5EbaZlL3dDMiOOhBCgEglKLHHJ8+c01vXmZvxc3ljqx9cMPfDM0JmqRHbkR3GXUgoWkpPGGGAhjoXH7TyUqBSEqoV1Y2iaelie88EpCSAE0MMMtvA/wwwyD/2Q==" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">Hello Juliet</div>
-                                    <div class="artist">Clarion</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAYFBwgCBP/EAC4QAAEDAwMDBAAFBQAAAAAAAAECAwQABREGEiExQWEHEyJRFBUjMnFikbHB8P/EABcBAQEBAQAAAAAAAAAAAAAAAAMBAgD/xAAbEQACAwEBAQAAAAAAAAAAAAAAAQIRMRIhIv/aAAwDAQACEQMRAD8A0dMvzMeI49sI2pCvmQkY8ntUVA1Xb5cMyEPsle8pDZWQSfGf+NV16hTnLC21DUUkvJ9x1Se6QScZ+uKqgXeaGWnjEWtt8rLa9pGcDJP8Y5p+YoVQTLS9Q/WCVHuKIFh2MJx83l4U4o/0g8JHk8ntxTVo3VDtzt0ZRk7lK5dK8KJPnPX661lF2W9NvLy3SULcdCFbhnb4JPTAFXFcmIWnYkdy03dhTq1AtoSfdS6kbMgqBwDjn6rThGklrO48VaaEj3NwzBGMdZGAfcHKcYznP80Un+m1+tztvRiUpc1YAcaOTggn5DxRRyg7pIy6EXVsD85tyYzz7jLsdQ/WB3kpUMZ2n93GRjPmutNM3aNbIsCeu2ykJ/STLAdcW0nG1OQo46dsjHYYr1zXPxMncwhLhCgpWCBj6yCc9q4j6gcXBmR5CkIfbWAlXT44B/b/AHFakkydULkG0WG12K7NLafdg4c96Q585ORkqOAM56nxSENPy2rLZ2oUQPSJDjryZLZUd7e5KUggjjJKTjzVwadcjky5SmkquilrbDh7BSRjKehx57cVCaf1C1+KisrefZiJZK0qcje3uO8p2jKsg/HJ4xjH3Uxl1DboZhenbbOi4UpYe6q64CUgn75IURiipy0XZiYyExlsKWtXz3ghYwccAGimVHHpu+nobUcGG2t19lISnngAdz9mk3Tdl9+5z13Bx0N7kIStHRSxngdBwP8ANFFGn82G9I2wxnZGqHmp7TraHQpbe0YXvRyMJ75GRz/qozRqYWrlCx3RL7SHSS24gZUlaRkKH0cAjFFFSRqOFhel+mFWV6dHnSESJgeDC1DcoFJTvIBI4PIJ+v5oooom2Vn/2Q==" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">mistakezzz
-Conteúdo explícito</div>
-                                    <div class="artist">iamsodead, d3r &amp; irlshitbih</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAHAABAAICAwEAAAAAAAAAAAAAAAECBAcFBggD/8QAKhAAAQIGAAQFBQAAAAAAAAAAAQACAwQFERIhBiIxQQcUUWGREyNCcXL/xAAXAQEBAQEAAAAAAAAAAAAAAAABAAID/8QAGREBAQEAAwAAAAAAAAAAAAAAAAERAiEx/9oADAMBAAIRAxEAPwDQR5rnW1AaPQJ+I9Ee4WaGrbQ9vLdo10VADsaXfqTwXFqXh5HqDG4TcOae7Y2WNaQR8hdAbbv1VLpTiSbd0VmuxeCRdEhNrt91n8NyRqFekpc7D4rcr9LDZWCTZchwtU4dMrktNRh9pjuY2vYLN3Oi9aQKbIy/Dxl4LWNdiSWD1OyfleSOJJA0+vz0rYYsiux/k7C2XMzlZgwWVGJXwIER+Yf5x1jzXzwxtbHlwvbvda74rqkOrVyYm4LSIbtN1a4WOHqcMQe6K2eugui6pYi47qGtHXSIgPtEjxPLCAYjvpNOQZloE97LGG/2iJhB19/ZERQf/9k=" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">War of Change</div>
-                                    <div class="artist">Thousand Foot Krutch</div>
-                                </div>
-                            </div>
-                            <div class="track">
-                                <img src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAoACgDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUDBgcEAv/EACsQAAEDAwIGAgICAwAAAAAAAAECAwQABRESIQYTFDFBUTJhByIjgUJicf/EABgBAAMBAQAAAAAAAAAAAAAAAAACAwEE/8QAGhEAAwADAQAAAAAAAAAAAAAAAAECAxESIf/aAAwDAQACEQMRAD8AR/h61W+x26XOkMOvRmlhTr6Ggf0wTq3IJwAdgCdicVvCrm27CYgwWJrPWoLsf+BGHmdJJIUV4SMb5O+/b1l3D11s8Tgxhme20pWpqPleAjICyVrOO2AfZ3+6jtn5ntcSbKaj2qMtrlgNvMoWAR7T/HnyR4FVctPnXpNXLXW/DZ4l4tUS0sAMPuRkqEUvJ06Obj4fLOc7dsZ81Q+IRZrhxMphu0zk3iPGUNCyjKE7HchWnGCPOc+KUW/jzh2TcJMlNtidM6XNba4q9PMUAFE5Tk7DHjz7qS78e2mGzzLNAhx0Q1Jcdbjo0LcQrbYlIONWMkH1W8VPtLSFWWKfM0mzDfyRw3K6GZekoLbbUkJQCkJUpGPkMHsD7oq48X321XzhW4JLUeFIkLCFLLYU4G9SASlKdzgH32Hailc7Gm9Czivi6332yu2SChHUlQc5gV88JV29A5x9VXLzaRaRISt4Q1hQbVHWFZbSADsFbnc9/IqucOcPz13VtsI1dQ082hRVpBVy1dye3903Ytd3bZkmc04HUpGlch5P6gfZzkY8AUPI6bexoiZSlrwaWuG5Pt4SytSmlkJAIGgkjJA332B/uvFotslm43C3pLadcUaRqKk5DjZP3Rw27OZhLU7a5C184pS6ylS2wP8AXAwMb7ezTCU6huR1Dcfo5CmThDpJHMUsK7FRUQABknA9CseSn43vZa8eHhOVpojtDlnam9Fem2WLq0StqQVKCcb6cYP6+/OaKq3G0FxUtiYtwgLjpTlCcjUM57mis60c/DYliXpL05b1xbLowQ23/in3tXS9cYZlpUI7SQE5UOWMZ9AUUUhU7UXS2uSG0dMxpKQggJA30gUrdkR3W9KEMoQ32TyxlRHnVjJ/5nFFFAEkm+CRDTH5SUMhPxG2k+qKKKA2f//Z" width="32" height="32" alt="" />
-                                <div class="infos">
-                                    <div class="name">I Said It
-Conteúdo explícito</div>
-                                    <div class="artist">Nonpoint</div>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
                 </div>
             </section>
             <section>
