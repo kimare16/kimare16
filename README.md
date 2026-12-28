@@ -51,40 +51,33 @@ Most of my experiments start with a simple question:
 Because obsolete doesn't mean useless.
 
 <details>
-<summary>Back in service, retired and awaiting reassignment</summary>
+<summary>Back in service and awaiting next mission</summary>
 
 **Back in service**
 
-- **Sony VAIO (2008)** · Headless Debian and Ansible control node.
-- **Old tablet** · Baby monitor.
-- **Old smartphone** · IP camera.
-- **Another old smartphone** · Kitchen clock and photo frame.
-- **1GB laptop** · Web server.
+- **1GB RAM tablet** · Nixie clock.
+- **PS Vita / PS TV**
+- **PSP-3001**
+- **PSP-2001**
+- **iPod Classic** · Rockbox.
+- **PS3**
+- **Redmi Note 9 Pro** · Wide-angle camera.
+- **iPhone 8** · Close-up camera.
+- **Sony VAIO (2008)** · Headless Debian and Ansible.
 
-**Retired with honours**
+**Awaiting next mission**
 
-- **A very old laptop** · Sent to recycling.
-- **A very old desktop** · Sent to recycling.
-- **Old phones** · Sent to recycling.
-- **Old tablets** · Sent to recycling.
-- **Old laptop** · Sent to recycling.
-- **Old desktop** · Sent to recycling.
-- **An old monitor** · Sent to recycling.
-
-**Awaiting reassignment**
-
-- **A few phones**
-- **A few tablets**
-- **A few laptops**
+- **Nexus 6** · LineageOS.
+- **NVIDIA Shield Tablet**
 
 </details>
 
 <div align="center">
-  
+
   ![Metrics](./metrics.svg)
-  
-  </div>
-  
+
+</div>
+
   <!-- phrase:start -->
 > The right man in the wrong place can make all the difference in the world.
 <!-- phrase:end -->
