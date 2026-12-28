@@ -14,44 +14,81 @@ I build tools, experiment with systems and have a habit of giving retired hardwa
 
 Windows 10 and Manjaro Linux at home. Windows 11 and other operating systems at work.
 
-**Comfortable with:** Bash, PowerShell, Python
+| In use | Learning | Memory banks |
+| --- | --- | --- |
+| Bash · PowerShell · Python | Go · Ansible · OpenTofu · Policy as Code | Pascal · BASIC · Visual Basic · C/C++ |
+
+<p>
+  <img height="28" alt="Bash" src="https://cdn.simpleicons.org/gnubash" />
+  <img height="28" alt="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" />
+  <img height="28" alt="Python" src="https://cdn.simpleicons.org/python" />
+  <img height="28" alt="Go" src="https://cdn.simpleicons.org/go" />
+  <img height="28" alt="Linux" src="https://cdn.simpleicons.org/linux" />
+  <img height="28" alt="Debian" src="https://cdn.simpleicons.org/debian" />
+  <img height="28" alt="Windows" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" />
+  <img height="28" alt="Ansible" src="https://cdn.simpleicons.org/ansible" />
+  <img height="28" alt="OpenTofu" src="https://cdn.simpleicons.org/opentofu" />
+  <img height="28" alt="Docker" src="https://cdn.simpleicons.org/docker" />
+  <img height="28" alt="GitHub" src="https://cdn.simpleicons.org/github" />
+</p>
 
 From system maintenance and migrations to automating the little things nobody enjoys doing manually.
 
 ## 🧪 In the lab
 
-Exploring security, infrastructure, resilience, disaster recovery and system performance in controlled lab environments.
-
-**Currently learning:** Go, Policy as Code, OpenTofu, Ansible.
-
-## 🛠️ Currently building
-
-- **MediaForge:** Making media workflows less complicated.
-- **AgentCore:** Experimenting with AI agent tooling and coordination.
-- **VAIO Revival:** Giving a 2008 Sony VAIO a second life as a Debian-based Ansible control node, with memory and storage upgrades as part of the revival. Work in progress.
+- **VAIO Revival:** Giving a 2008 Sony VAIO a second life as a headless Debian-based Ansible control node — screen dead, running over HDMI, SSH and Wi-Fi, with memory and storage upgrades as part of the revival. Work in progress.
+- **Taming Windows:** Turning a stubborn system into something quieter, leaner and more predictable.
+- **Automation:** Small scripts for the jobs that keep coming back.
+- **Linux:** More at home in a terminal every day.
 
 ## ♻️ Old tech, new tricks
 
 Because obsolete doesn't mean useless.
 
+<details>
+<summary>Back in service, retired and awaiting reassignment</summary>
+
 **Back in service**
 
-- 🕰️ 1GB RAM tablet · Repurposed as a Nixie-style clock.
-- 🎮 PS Vita / PS TV · Homebrew and entertainment, including long journeys with the Vita.
-- 🚗 PSP-3001 · Short-trip companion. Especially useful while waiting at the mechanic.
-- 👾 PSP-2001 · Retro gaming (GBC/GBA) and portable media centre.
-- 🎵 iPod Classic · Revived with Rockbox.
-- 🕹️ PS3 · Retro gaming and homebrew.
-- 🎥 Redmi Note 9 Pro · Repurposed as a wide-angle camera.
-- 📸 iPhone 8 · My former go-to for car photography. Still delivers impressive results for its age. Now repurposed as a close-up camera (also testing a community-built iPod-style music player).
+- **Samsung Galaxy S10+** · Repurposed as a smart clock, media remote and secondary monitor.
+- **Samsung Galaxy S7** · Repurposed as an IP webcam.
+- **Redmi Note 9 Pro** · Repurposed as a wide-angle camera.
+- **Redmi Note 7** · Repurposed as a baby monitor.
+- **Redmi 4A** · Repurposed as a smart remote.
+- **HP 250 G4** · Repurposed as a home server running Debian.
+- **LG G4** · Repurposed as an audio player and digital photo frame.
 
-**Awaiting their next mission**
+**Retired with honours**
 
-- 📱 Nexus 6 · Running LineageOS. Retired from daily-driver duty, awaiting its next mission.
-- 🔋 NVIDIA Shield Tablet · Still looking for a new purpose.
+- **Huawei P8 Lite**
+- **Nokia Lumia 520**
+
+**Awaiting reassignment**
+
+- **Samsung Galaxy A3 (2016)**
+- **Samsung Galaxy A5 (2017)**
+- **Sony Xperia M2**
+- **Alcatel One Touch Idol 3**
+- **Microsoft Surface RT**
+
+</details>
+
+## 💾 Memory banks
+
+Pascal, BASIC, Visual Basic and C/C++ live there — mostly dormant, occasionally useful, never completely forgotten.
+
+Still learning. Still experimenting. Still giving old hardware another chance.
+
+<!-- phrase:start -->
+> 2008 hasn't given up yet. Neither have I.
+<!-- phrase:end -->
 
 ---
 
 <div align="center">
-<img src="panoramica-boot.png" alt="Dual boot — Manjaro Linux / Windows 10" width="540">
+
+![A view from above the clouds](./panoramic_photo.jpg)
+
+*A view from above the clouds.*
+
 </div>
