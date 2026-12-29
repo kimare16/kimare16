@@ -100,3 +100,12 @@ Because obsolete doesn't mean useless.
 ![Dual boot selection screen](./panoramica-boot.png)
 
 </div>
+
+
+## 🎮 Recently played
+
+<div align="center">
+
+![Steam recently played](./steam.svg)
+
+</div>
