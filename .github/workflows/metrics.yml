@@ -22,7 +22,8 @@ jobs:
           plugin_isocalendar_duration: full-year
           plugin_languages: yes
           plugin_languages_threshold: 2%
-          # Apple Music only (separate SVG)
+
+      # Apple Music only (separate SVG)
       - name: Apple Music metrics
         uses: lowlighter/metrics@latest
         with:
@@ -35,16 +36,9 @@ jobs:
           plugin_music_mode: playlist
           plugin_music_playlist: https://embed.music.apple.com/pt/playlist/favourite-songs/pl.u-1LUNX6X27r
           plugin_music_limit: 3
-           
-           
-           
-           
-           
-           
-           
-
 
       # Steam recently-played only (separate SVG, no player section)
+      # plugin_steam_user must be the numeric SteamID64, quoted as a string
       - name: Steam recently played
         uses: lowlighter/metrics@latest
         with:
@@ -54,6 +48,6 @@ jobs:
           base: ""
           plugin_steam: yes
           plugin_steam_token: ${{ secrets.STEAM_TOKEN }}
-          plugin_steam_user: 76561197990557790
+          plugin_steam_user: "76561197990557790"
           plugin_steam_sections: recently-played
-          plugin_steam_recently_played_limit: 3
+          plugin_steam_recent_games_limit: 3
